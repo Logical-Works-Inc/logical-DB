@@ -70,3 +70,11 @@ cargo run -p logical-db-e2e --bin ci_local -- --receipt    # also write evidence
 That binary is the one definition of the gate. CI runs the same commands on
 GitHub-hosted runners only; `ci_routing` refuses a self-hosted runner. External
 contributions are not accepted (`CONTRIBUTING.md`).
+
+## Engineering standard
+Build for the user, who never sees the complexity: a simple, fast surface over a core that survives crashes, load,
+hostile input and other tenants. Each change answers its user's questions: is it better than what I use, is it
+instant, can I reach it, does it work for me and on my device, does my work survive a crash and a rush, is my data
+mine alone, is it safe, will it act the same tomorrow, will you know when it breaks, is it what it says, can it be
+changed and replaced safely, and does it cost only what I asked for. Notes of past fixes and one-user scope describe
+defects, never the design: read them for the class, then build for every user.
